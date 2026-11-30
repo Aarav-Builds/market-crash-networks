@@ -1,0 +1,45 @@
+Constituent columns: ['Symbol', 'Security', 'GICS Sector', 'GICS Sub-Industry', 'Headquarters Location', 'Date added', 'CIK', 'Founded']
+Constituents: 503 | sectors: 11
+GICS Sector
+Industrials               83
+Financials                76
+Information Technology    74
+Health Care               60
+Consumer Discretionary    47
+Consumer Staples          33
+Utilities                 31
+Real Estate               30
+Materials                 25
+Communication Services    23
+Energy                    21
+
+yfinance version: 1.7.0
+Price table shape (days x tickers): (4023, 501)
+First/last date: 2010-01-04 00:00:00 2025-12-30 00:00:00
+Tickers requested: 503 | returned with any data: 501
+Missing entirely: ['FDXF', 'HONA']
+Tickers with data starting on or before 2010-01-31: 420
+Tickers with data starting on or before 2012-01-31: 436
+Tickers with data starting on or before 2015-01-31: 458
+Tickers with data starting on or before 2018-01-31: 473
+Tickers with data starting on or before 2020-01-31: 483
+Gaps inside full-history tickers (NaN cells): 3
+Worst 10 tickers by missing days:
+Ticker
+Q       3978
+SNDK    3802
+GEV     3581
+SOLV    3580
+RDDT    3577
+VLTO    3461
+KVUE    3356
+GEHC    3261
+CEG     3032
+HOOD    2912
+
+Sample rows:
+Ticker              A      AAPL  ABBV  ABNB        ABT
+Date                                                  
+2010-01-04  19.772951  6.400961   NaN   NaN  18.078804
+2010-01-05  19.558168  6.412028   NaN   NaN  17.932739
+2010-01-06  19.488684  6.310035   NaN   NaN  18.032330

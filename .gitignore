@@ -1,0 +1,22 @@
+# Large data files: rebuilt by the scripts
+data/raw_2010_2025/a_prices.csv
+data/final_2010_2025/prices_final_2010_2025.csv
+data/final_2010_2025/logreturns_final_2010_2025.csv
+*.xlsx
+
+# Generated Cytoscape files for all 144 windows (~100 MB)
+cytoscape/all_windows/
+
+# Not part of the code repository
+archive/
+writing/
+docs/
+
+# Python and OS clutter
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+~$*

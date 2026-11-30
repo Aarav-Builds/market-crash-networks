@@ -1,0 +1,86 @@
+Ticker,Company,Reason
+SW,Smurfit Westrock,"Smurfit Westrock only listed in July 2024; Yahoo fills 2010-2024 with a thinly traded predecessor line (price unchanged on 63% of days, 95% in 2010): stale data, not real trading."
+ABBV,AbbVie,Not complete: first price 2013-01-02
+ABNB,Airbnb,Not complete: first price 2020-12-10
+ALLE,Allegion,Not complete: first price 2013-11-18
+AMCR,Amcor,Not complete: first price 2012-05-15
+ANET,Arista Networks,Not complete: first price 2014-06-06
+APO,Apollo Global Management,Not complete: first price 2011-03-30
+APP,AppLovin,Not complete: first price 2021-04-15
+APTV,Aptiv,Not complete: first price 2011-11-17
+ARES,Ares Management,Not complete: first price 2014-05-02
+BE,Bloom Energy,Not complete: first price 2018-07-25
+CARR,Carrier Global,Not complete: first price 2020-03-19
+CBOE,Cboe Global Markets,Not complete: first price 2010-06-15
+CDW,CDW Corporation,Not complete: first price 2013-06-27
+CHTR,Charter Communications,Not complete: first price 2010-01-05
+CVNA,Carvana,Not complete: first price 2017-04-28
+XYZ,"Block, Inc.",Not complete: first price 2015-11-19
+CEG,Constellation Energy,Not complete: first price 2022-01-19
+CFG,Citizens Financial Group,Not complete: first price 2014-09-24
+COIN,Coinbase,Not complete: first price 2021-04-14
+CPAY,Corpay,Not complete: first price 2010-12-15
+CRWD,CrowdStrike,Not complete: first price 2019-06-12
+CTVA,Corteva,Not complete: first price 2019-05-24
+DDOG,Datadog,Not complete: first price 2019-09-19
+DELL,Dell Technologies,Not complete: first price 2016-08-17
+FANG,Diamondback Energy,Not complete: first price 2012-10-12
+DASH,DoorDash,Not complete: first price 2020-12-09
+DOW,Dow Inc.,Not complete: first price 2019-03-20
+EXE,Expand Energy,Not complete: first price 2021-02-10
+FERG,Ferguson Enterprises,Not complete: first price 2010-01-05
+FISV,Fiserv,Not complete: 1 missing day(s) inside the period
+P,Everpure,Not complete: first price 2015-10-06
+FOX,Fox Corporation (Class B),Not complete: first price 2019-03-13
+FOXA,Fox Corporation (Class A),Not complete: first price 2019-03-12
+FTV,Fortive,Not complete: first price 2016-07-05
+GDDY,GoDaddy,Not complete: first price 2015-03-31
+GEHC,GE HealthCare,Not complete: first price 2022-12-15
+GEV,GE Vernova,Not complete: first price 2024-03-27
+GM,General Motors,Not complete: first price 2010-11-18
+GNRC,Generac,Not complete: first price 2010-02-11
+HCA,HCA Healthcare,Not complete: first price 2011-03-10
+HII,Huntington Ingalls Industries,Not complete: first price 2011-03-22
+HLT,Hilton Worldwide,Not complete: first price 2013-12-12
+HPE,Hewlett Packard Enterprise,Not complete: first price 2015-10-19
+HWM,Howmet Aerospace,Not complete: first price 2016-11-01
+INVH,Invitation Homes,Not complete: first price 2017-02-01
+IQV,IQVIA,Not complete: first price 2013-05-09
+IR,Ingersoll Rand,Not complete: first price 2017-05-12
+KEYS,Keysight Technologies,Not complete: first price 2014-10-20
+KHC,Kraft Heinz,Not complete: first price 2015-07-06
+KKR,KKR & Co.,Not complete: first price 2010-07-15
+KMI,Kinder Morgan,Not complete: first price 2011-02-11
+KVUE,Kenvue,Not complete: first price 2023-05-04
+LITE,Lumentum,Not complete: first price 2015-07-23
+LYB,LyondellBasell,Not complete: first price 2010-04-28
+MPC,Marathon Petroleum,Not complete: first price 2011-06-24
+META,Meta Platforms,Not complete: first price 2012-05-18
+MRNA,Moderna,Not complete: first price 2018-12-07
+NCLH,Norwegian Cruise Line Holdings,Not complete: first price 2013-01-18
+NWS,News Corp (Class B),Not complete: first price 2013-06-19
+NWSA,News Corp (Class A),Not complete: first price 2013-06-19
+NXPI,NXP Semiconductors,Not complete: first price 2010-08-06
+HOOD,Robinhood Markets,Not complete: first price 2021-07-29
+OTIS,Otis Worldwide,Not complete: first price 2020-03-19
+PANW,Palo Alto Networks,Not complete: first price 2012-07-20
+PLTR,Palantir Technologies,Not complete: first price 2020-09-30
+PSX,Phillips 66,Not complete: first price 2012-04-12
+PYPL,PayPal,Not complete: first price 2015-07-06
+Q,Qnity Electronics,Not complete: first price 2025-10-27
+RDDT,Reddit,Not complete: first price 2024-03-21
+NOW,ServiceNow,Not complete: first price 2012-06-29
+SNDK,Sandisk,Not complete: first price 2025-02-13
+SOLV,Solventum,Not complete: first price 2024-03-26
+SYF,Synchrony Financial,Not complete: first price 2014-07-31
+TRGP,Targa Resources,Not complete: first price 2010-12-07
+TSLA,"Tesla, Inc.",Not complete: first price 2010-06-29
+UBER,Uber,Not complete: first price 2019-05-10
+VEEV,Veeva Systems,Not complete: first price 2013-10-16
+VICI,Vici Properties,Not complete: first price 2018-01-02
+VLTO,Veralto,Not complete: first price 2023-10-04
+VRT,Vertiv,Not complete: first price 2018-08-02
+VST,Vistra Corp.,Not complete: first price 2016-10-05
+WDAY,"Workday, Inc.",Not complete: first price 2012-10-12
+XYL,Xylem Inc.,Not complete: first price 2011-10-13
+ZTS,Zoetis,Not complete: first price 2013-02-01

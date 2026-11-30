@@ -1,0 +1,26 @@
+Input: /mnt/project-files/course-project/final_data_2010_2025/logreturns_final_2010_2025.csv
+Phase 2 sanity checks: 144 windows, T=1000, step=21, N=416 stocks
+
+Every tree has 416 nodes, 415 edges, is connected and acyclic, distances in [0, 2]: True
+Window dates: first 2010-01-05..2013-12-23, last 2021-12-08..2025-12-02
+Mean correlation across windows: min 0.258, max 0.448
+Normalized tree length across windows: min 0.712, max 0.872
+
+Calm window: 2014-01-07 to 2017-12-22 (window 49)
+  mean correlation 0.293, normalized tree length 0.865
+  links joining two stocks of the same GICS sector: 83.4% (random links would give 11.0%; 1,000 sector shuffles: max 15.7%)
+  top 10 hubs by degree: ITW (Industrials, 20), BLK (Financials, 13), XEL (Utilities, 11), BRK-B (Financials, 10), TMO (Health Care, 9), MA (Financials, 9), IVZ (Financials, 9), TEL (Information Technology, 8), IEX (Industrials, 8), PFG (Financials, 8)
+  GE in the data: True, degree 1
+
+  Same-sector share of links, by sector (links touching that sector):
+    Industrials               66 stocks,  90 links, 61% stay inside the sector
+    Financials                64 stocks,  98 links, 64% stay inside the sector
+    Information Technology    57 stocks,  61 links, 66% stay inside the sector
+    Health Care               52 stocks,  53 links, 91% stay inside the sector
+    Consumer Discretionary    39 stocks,  41 links, 63% stay inside the sector
+    Consumer Staples          31 stocks,  31 links, 90% stay inside the sector
+    Utilities                 29 stocks,  29 links, 97% stay inside the sector
+    Real Estate               28 stocks,  29 links, 86% stay inside the sector
+    Materials                 20 stocks,  21 links, 67% stay inside the sector
+    Energy                    15 stocks,  15 links, 87% stay inside the sector
+    Communication Services    15 stocks,  16 links, 38% stay inside the sector

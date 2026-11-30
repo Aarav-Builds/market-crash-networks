@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<vizmap id="VizMap-asset-tree" documentVersion="3.1">
+  <visualStyle name="Asset tree (sector colours)">
+    <network>
+      <visualProperty name="NETWORK_BACKGROUND_PAINT" default="#FFFFFF"/>
+    </network>
+    <node>
+      <dependency name="nodeSizeLocked" value="true"/>
+      <visualProperty name="NODE_SHAPE" default="ELLIPSE"/>
+      <visualProperty name="NODE_BORDER_PAINT" default="#FFFFFF"/>
+      <visualProperty name="NODE_BORDER_WIDTH" default="1.0"/>
+      <visualProperty name="NODE_LABEL_COLOR" default="#000000"/>
+      <visualProperty name="NODE_FILL_COLOR" default="#C0C0C0">
+        <discreteMapping attributeType="string" attributeName="sector">
+          <discreteMappingEntry value="#1f77b4" attributeValue="Information Technology"/>
+          <discreteMappingEntry value="#2ca02c" attributeValue="Financials"/>
+          <discreteMappingEntry value="#d62728" attributeValue="Health Care"/>
+          <discreteMappingEntry value="#ff7f0e" attributeValue="Industrials"/>
+          <discreteMappingEntry value="#9467bd" attributeValue="Consumer Discretionary"/>
+          <discreteMappingEntry value="#8c564b" attributeValue="Consumer Staples"/>
+          <discreteMappingEntry value="#e377c2" attributeValue="Utilities"/>
+          <discreteMappingEntry value="#7f7f7f" attributeValue="Real Estate"/>
+          <discreteMappingEntry value="#bcbd22" attributeValue="Materials"/>
+          <discreteMappingEntry value="#17becf" attributeValue="Energy"/>
+          <discreteMappingEntry value="#000000" attributeValue="Communication Services"/>
+        </discreteMapping>
+      </visualProperty>
+      <visualProperty name="NODE_SIZE" default="20">
+        <continuousMapping attributeType="integer" attributeName="degree">
+          <continuousMappingPoint attrValue="1" equalValue="20" lesserValue="20" greaterValue="20"/>
+          <continuousMappingPoint attrValue="20" equalValue="115" lesserValue="115" greaterValue="115"/>
+        </continuousMapping>
+      </visualProperty>
+      <visualProperty name="NODE_LABEL" default="">
+        <passthroughMapping attributeType="string" attributeName="name"/>
+      </visualProperty>
+      <visualProperty name="NODE_LABEL_FONT_SIZE" default="8">
+        <continuousMapping attributeType="integer" attributeName="degree">
+          <continuousMappingPoint attrValue="3" equalValue="8" lesserValue="8" greaterValue="8"/>
+          <continuousMappingPoint attrValue="16" equalValue="40" lesserValue="40" greaterValue="40"/>
+        </continuousMapping>
+      </visualProperty>
+    </node>
+    <edge>
+      <visualProperty name="EDGE_WIDTH" default="3.0"/>
+      <visualProperty name="EDGE_STROKE_UNSELECTED_PAINT" default="#999999">
+        <continuousMapping attributeType="float" attributeName="distance">
+          <continuousMappingPoint attrValue="0.20" equalValue="#440154" lesserValue="#440154" greaterValue="#440154"/>
+          <continuousMappingPoint attrValue="0.40" equalValue="#414487" lesserValue="#414487" greaterValue="#414487"/>
+          <continuousMappingPoint attrValue="0.60" equalValue="#2a788e" lesserValue="#2a788e" greaterValue="#2a788e"/>
+          <continuousMappingPoint attrValue="0.80" equalValue="#22a884" lesserValue="#22a884" greaterValue="#22a884"/>
+          <continuousMappingPoint attrValue="1.00" equalValue="#7ad151" lesserValue="#7ad151" greaterValue="#7ad151"/>
+          <continuousMappingPoint attrValue="1.20" equalValue="#fde725" lesserValue="#fde725" greaterValue="#fde725"/>
+        </continuousMapping>
+      </visualProperty>
+    </edge>
+  </visualStyle>
+</vizmap>

@@ -1,0 +1,416 @@
+source,target,rho,distance,source_sector,target_sector,source_company,target_company,same_sector
+GOOG,GOOGL,0.989271,0.146486,Communication Services,Communication Services,Alphabet Inc. (Class C),Alphabet Inc. (Class A),True
+CMS,XEL,0.908963,0.426700,Utilities,Utilities,CMS Energy,Xcel Energy,True
+CMS,DTE,0.900079,0.447038,Utilities,Utilities,CMS Energy,DTE Energy,True
+WEC,XEL,0.893942,0.460561,Utilities,Utilities,WEC Energy Group,Xcel Energy,True
+ES,XEL,0.891182,0.466514,Utilities,Utilities,Eversource Energy,Xcel Energy,True
+LNT,XEL,0.883117,0.483494,Utilities,Utilities,Alliant Energy,Xcel Energy,True
+AEP,XEL,0.880992,0.487868,Utilities,Utilities,American Electric Power,Xcel Energy,True
+MET,PRU,0.880776,0.488312,Financials,Financials,MetLife,Prudential Financial,True
+KEY,RF,0.877715,0.494541,Financials,Financials,KeyCorp,Regions Financial Corporation,True
+PNC,USB,0.876394,0.497205,Financials,Financials,PNC Financial Services,U.S. Bancorp,True
+PNW,XEL,0.875786,0.498425,Utilities,Utilities,Pinnacle West Capital,Xcel Energy,True
+FITB,RF,0.874983,0.500034,Financials,Financials,Fifth Third Bancorp,Regions Financial Corporation,True
+FITB,TFC,0.874700,0.500601,Financials,Financials,Fifth Third Bancorp,Truist Financial,True
+PNC,TFC,0.868543,0.512752,Financials,Financials,PNC Financial Services,Truist Financial,True
+C,JPM,0.868277,0.513269,Financials,Financials,Citigroup,JPMorgan Chase,True
+BAC,C,0.867856,0.514089,Financials,Financials,Bank of America,Citigroup,True
+ED,XEL,0.864650,0.520288,Utilities,Utilities,Consolidated Edison,Xcel Energy,True
+AEP,DUK,0.861488,0.526331,Utilities,Utilities,American Electric Power,Duke Energy,True
+GS,MS,0.860750,0.527731,Financials,Financials,Goldman Sachs,Morgan Stanley,True
+AEE,XEL,0.856223,0.536240,Utilities,Utilities,Ameren,Xcel Energy,True
+FRT,REG,0.855889,0.536863,Real Estate,Real Estate,Federal Realty Investment Trust,Regency Centers,True
+JPM,USB,0.849938,0.547835,Financials,Financials,JPMorgan Chase,U.S. Bancorp,True
+HBAN,KEY,0.848152,0.551087,Financials,Financials,Huntington Bancshares,KeyCorp,True
+DHI,LEN,0.847049,0.553085,Consumer Discretionary,Consumer Discretionary,D. R. Horton,Lennar,True
+UDR,VMRK,0.844740,0.557243,Real Estate,Real Estate,"UDR, Inc.",Vivmark Residential,True
+MTB,USB,0.841166,0.563620,Financials,Financials,M&T Bank,U.S. Bancorp,True
+DUK,SO,0.839788,0.566060,Utilities,Utilities,Duke Energy,Southern Company,True
+ESS,UDR,0.839759,0.566111,Real Estate,Real Estate,Essex Property Trust,"UDR, Inc.",True
+GS,JPM,0.836739,0.571420,Financials,Financials,Goldman Sachs,JPMorgan Chase,True
+KIM,REG,0.829516,0.583925,Real Estate,Real Estate,Kimco Realty,Regency Centers,True
+DOC,WELL,0.827338,0.587642,Real Estate,Real Estate,Healthpeak Properties,Welltower,True
+MA,V,0.825861,0.590152,Financials,Financials,Mastercard,Visa Inc.,True
+USB,WFC,0.824792,0.591960,Financials,Financials,U.S. Bancorp,Wells Fargo,True
+EXR,PSA,0.822748,0.595402,Real Estate,Real Estate,Extra Space Storage,Public Storage,True
+PFG,PRU,0.819398,0.601002,Financials,Financials,Principal Financial Group,Prudential Financial,True
+RJF,SCHW,0.816083,0.606493,Financials,Financials,Raymond James Financial,Charles Schwab Corporation,True
+BNY,NTRS,0.815916,0.606769,Financials,Financials,BNY Mellon,Northern Trust,True
+LEN,PHM,0.813079,0.611425,Consumer Discretionary,Consumer Discretionary,Lennar,PulteGroup,True
+D,DTE,0.810976,0.614856,Utilities,Utilities,Dominion Energy,DTE Energy,True
+GL,PFG,0.810709,0.615290,Financials,Financials,Globe Life,Principal Financial Group,True
+BNY,STT,0.809513,0.617231,Financials,Financials,BNY Mellon,State Street Corporation,True
+CMS,NEE,0.809193,0.617749,Utilities,Utilities,CMS Energy,NextEra Energy,True
+NUE,STLD,0.806912,0.621431,Materials,Materials,Nucor,Steel Dynamics,True
+JPM,PRU,0.801080,0.630745,Financials,Financials,JPMorgan Chase,Prudential Financial,True
+MLM,VMC,0.799937,0.632555,Materials,Materials,Martin Marietta Materials,Vulcan Materials Company,True
+CPT,UDR,0.799443,0.633336,Real Estate,Real Estate,Camden Property Trust,"UDR, Inc.",True
+CCL,RCL,0.793653,0.642412,Consumer Discretionary,Consumer Discretionary,Carnival Corporation,Royal Caribbean Group,True
+AMP,IVZ,0.793435,0.642751,Financials,Financials,Ameriprise Financial,Invesco,True
+CVX,XOM,0.791601,0.645599,Energy,Energy,Chevron Corporation,ExxonMobil,True
+BEN,IVZ,0.790372,0.647500,Financials,Financials,Franklin Resources,Invesco,True
+ETR,XEL,0.790282,0.647639,Utilities,Utilities,Entergy,Xcel Energy,True
+CB,TRV,0.790220,0.647735,Financials,Financials,Chubb Limited,Travelers Companies (The),True
+LVS,WYNN,0.789486,0.648866,Consumer Discretionary,Consumer Discretionary,Las Vegas Sands,Wynn Resorts,True
+PEG,XEL,0.788709,0.650062,Utilities,Utilities,Public Service Enterprise Group,Xcel Energy,True
+MS,RJF,0.788673,0.650119,Financials,Financials,Morgan Stanley,Raymond James Financial,True
+BLK,IVZ,0.787790,0.651475,Financials,Financials,BlackRock,Invesco,True
+AEP,PPL,0.786908,0.652828,Utilities,Utilities,American Electric Power,PPL Corporation,True
+BNY,PNC,0.782423,0.659662,Financials,Financials,BNY Mellon,PNC Financial Services,True
+COP,DVN,0.779761,0.663685,Energy,Energy,ConocoPhillips,Devon Energy,True
+AON,MRSH,0.779646,0.663859,Financials,Financials,Aon plc,Marsh McLennan,True
+AMP,PFG,0.779340,0.664320,Financials,Financials,Ameriprise Financial,Principal Financial Group,True
+BEN,TROW,0.778113,0.666163,Financials,Financials,Franklin Resources,T. Rowe Price,True
+DAL,UAL,0.777584,0.666957,Industrials,Industrials,Delta Air Lines,United Airlines Holdings,True
+HAL,SLB,0.770156,0.678002,Energy,Energy,Halliburton,Schlumberger,True
+FRT,SPG,0.769860,0.678439,Real Estate,Real Estate,Federal Realty Investment Trust,Simon Property Group,True
+ATO,LNT,0.767179,0.682380,Utilities,Utilities,Atmos Energy,Alliant Energy,True
+DVN,EOG,0.758565,0.694888,Energy,Energy,Devon Energy,EOG Resources,True
+DAL,LUV,0.757644,0.696212,Industrials,Industrials,Delta Air Lines,Southwest Airlines,True
+ADP,PAYX,0.756600,0.697711,Industrials,Industrials,Automatic Data Processing,Paychex,True
+MCO,SPGI,0.756413,0.697979,Financials,Financials,Moody's Corporation,S&P Global,True
+MCHP,TXN,0.754777,0.700319,Information Technology,Information Technology,Microchip Technology,Texas Instruments,True
+CPT,MAA,0.749355,0.708018,Real Estate,Real Estate,Camden Property Trust,Mid-America Apartment Communities,True
+DTE,NI,0.747683,0.710376,Utilities,Utilities,DTE Energy,NiSource,True
+DTE,SRE,0.746217,0.712437,Utilities,Utilities,DTE Energy,Sempra,True
+RSG,WM,0.743781,0.715848,Industrials,Industrials,Republic Services,Waste Management,True
+AMAT,LRCX,0.743187,0.716677,Information Technology,Information Technology,Applied Materials,Lam Research,True
+AWK,LNT,0.742928,0.717038,Utilities,Utilities,American Water Works,Alliant Energy,True
+ADI,TXN,0.742276,0.717947,Information Technology,Information Technology,Analog Devices,Texas Instruments,True
+APA,DVN,0.740506,0.720408,Energy,Energy,APA Corporation,Devon Energy,True
+BRK-B,USB,0.739015,0.722474,Financials,Financials,Berkshire Hathaway,U.S. Bancorp,True
+DTE,EIX,0.738881,0.722660,Utilities,Utilities,DTE Energy,Edison International,True
+COP,CVX,0.737259,0.724901,Energy,Energy,ConocoPhillips,Chevron Corporation,True
+AZO,ORLY,0.735548,0.727257,Consumer Discretionary,Consumer Discretionary,AutoZone,O'Reilly Automotive,True
+IEX,ITW,0.735282,0.727624,Industrials,Industrials,IDEX Corporation,Illinois Tool Works,True
+ETN,PH,0.735069,0.727916,Industrials,Industrials,Eaton Corporation,Parker Hannifin,True
+HD,LOW,0.734196,0.729114,Consumer Discretionary,Consumer Discretionary,Home Depot (The),Lowe's,True
+IP,PKG,0.733698,0.729797,Materials,Materials,International Paper,Packaging Corporation of America,True
+LMT,NOC,0.731084,0.733371,Industrials,Industrials,Lockheed Martin,Northrop Grumman,True
+AFL,GL,0.730858,0.733678,Financials,Financials,Aflac,Globe Life,True
+EOG,OXY,0.728124,0.737396,Energy,Energy,EOG Resources,Occidental Petroleum,True
+ITW,PH,0.724138,0.742781,Industrials,Industrials,Illinois Tool Works,Parker Hannifin,True
+AJG,MRSH,0.723435,0.743727,Financials,Financials,Arthur J. Gallagher & Co.,Marsh McLennan,True
+CSX,NSC,0.722811,0.744565,Industrials,Industrials,CSX Corporation,Norfolk Southern,True
+BXP,FRT,0.721565,0.746237,Real Estate,Real Estate,"BXP, Inc.",Federal Realty Investment Trust,True
+T,VZ,0.720446,0.747735,Communication Services,Communication Services,AT&T,Verizon,True
+HON,ITW,0.720129,0.748160,Industrials,Industrials,Honeywell Technologies,Illinois Tool Works,True
+CMI,PCAR,0.719531,0.748958,Industrials,Industrials,Cummins,Paccar,True
+CAH,MCK,0.719391,0.749145,Health Care,Health Care,Cardinal Health,McKesson Corporation,True
+L,PFG,0.717901,0.751131,Financials,Financials,Loews Corporation,Principal Financial Group,True
+GL,HIG,0.716639,0.752809,Financials,Financials,Globe Life,Hartford (The),True
+BKR,HAL,0.716395,0.753134,Energy,Energy,Baker Hughes,Halliburton,True
+VTR,WELL,0.715270,0.754626,Real Estate,Real Estate,Ventas,Welltower,True
+O,REG,0.715212,0.754702,Real Estate,Real Estate,Realty Income,Regency Centers,True
+MCHP,MPWR,0.714105,0.756168,Information Technology,Information Technology,Microchip Technology,Monolithic Power Systems,True
+EOG,HAL,0.713508,0.756956,Energy,Energy,EOG Resources,Halliburton,True
+DGX,LH,0.713307,0.757222,Health Care,Health Care,Quest Diagnostics,Labcorp,True
+COF,TFC,0.711351,0.759801,Financials,Financials,Capital One,Truist Financial,True
+BXP,PLD,0.711174,0.760035,Real Estate,Real Estate,"BXP, Inc.",Prologis,True
+KLAC,LRCX,0.710712,0.760642,Information Technology,Information Technology,KLA Corporation,Lam Research,True
+LVS,MGM,0.710413,0.761035,Consumer Discretionary,Consumer Discretionary,Las Vegas Sands,MGM Resorts,True
+EMR,PH,0.708045,0.764139,Industrials,Industrials,Emerson Electric,Parker Hannifin,True
+ETN,ROK,0.706633,0.765986,Industrials,Industrials,Eaton Corporation,Rockwell Automation,True
+BRK-B,MRSH,0.706615,0.766009,Financials,Financials,Berkshire Hathaway,Marsh McLennan,True
+EXC,PEG,0.705527,0.767428,Utilities,Utilities,Exelon,Public Service Enterprise Group,True
+CINF,TRV,0.705445,0.767534,Financials,Financials,Cincinnati Financial,Travelers Companies (The),True
+CNP,SRE,0.703799,0.769677,Utilities,Utilities,CenterPoint Energy,Sempra,True
+NSC,UNP,0.703714,0.769788,Industrials,Industrials,Norfolk Southern,Union Pacific Corporation,True
+AVGO,SWKS,0.702555,0.771292,Information Technology,Information Technology,Broadcom,Skyworks Solutions,True
+RVTY,TMO,0.701329,0.772879,Health Care,Health Care,Revvity,Thermo Fisher Scientific,True
+FDX,UPS,0.699915,0.774707,Industrials,Industrials,FedEx,United Parcel Service,True
+A,TMO,0.699548,0.775180,Health Care,Health Care,Agilent Technologies,Thermo Fisher Scientific,True
+ITW,SWK,0.699400,0.775370,Industrials,Industrials,Illinois Tool Works,Stanley Black & Decker,True
+DOV,PH,0.696539,0.779053,Industrials,Industrials,Dover Corporation,Parker Hannifin,True
+ROST,TJX,0.696259,0.779411,Consumer Discretionary,Consumer Discretionary,Ross Stores,TJX Companies,True
+AIG,PRU,0.695943,0.779817,Financials,Financials,American International Group,Prudential Financial,True
+ITW,MMM,0.695523,0.780354,Industrials,Industrials,Illinois Tool Works,3M,True
+CINF,WRB,0.692640,0.784041,Financials,Financials,Cincinnati Financial,W. R. Berkley Corporation,True
+CAH,COR,0.691432,0.785581,Health Care,Health Care,Cardinal Health,Cencora,True
+CDNS,SNPS,0.691230,0.785837,Information Technology,Information Technology,Cadence Design Systems,Synopsys,True
+AEP,FE,0.690190,0.787159,Utilities,Utilities,American Electric Power,FirstEnergy,True
+APH,TEL,0.688549,0.789241,Information Technology,Information Technology,Amphenol,TE Connectivity,True
+CMI,PH,0.687721,0.790290,Industrials,Industrials,Cummins,Parker Hannifin,True
+EVRG,PNW,0.686567,0.791749,Utilities,Utilities,Evergy,Pinnacle West Capital,True
+ITW,TT,0.686524,0.791804,Industrials,Industrials,Illinois Tool Works,Trane Technologies,True
+KO,PEP,0.686165,0.792256,Consumer Staples,Consumer Staples,Coca-Cola Company (The),PepsiCo,True
+CL,KMB,0.684858,0.793904,Consumer Staples,Consumer Staples,Colgate-Palmolive,Kimberly-Clark,True
+CI,ELV,0.684087,0.794875,Health Care,Health Care,Cigna,Elevance Health,True
+AME,IEX,0.684008,0.794974,Industrials,Industrials,Ametek,IDEX Corporation,True
+CAT,PH,0.681975,0.797528,Industrials,Industrials,Caterpillar Inc.,Parker Hannifin,True
+ARE,BXP,0.681765,0.797790,Real Estate,Real Estate,Alexandria Real Estate Equities,"BXP, Inc.",True
+MCHP,ON,0.681614,0.797980,Information Technology,Information Technology,Microchip Technology,ON Semiconductor,True
+AMT,CCI,0.680508,0.799365,Real Estate,Real Estate,American Tower,Crown Castle,True
+PH,PNR,0.678709,0.801612,Industrials,Industrials,Parker Hannifin,Pentair,True
+ELV,UNH,0.677985,0.802515,Health Care,Health Care,Elevance Health,UnitedHealth Group,True
+BRK-B,CB,0.676786,0.804008,Financials,Financials,Berkshire Hathaway,Chubb Limited,True
+BLK,MCO,0.676640,0.804189,Financials,Financials,BlackRock,Moody's Corporation,True
+FAST,GWW,0.674577,0.806750,Industrials,Industrials,Fastenal,W. W. Grainger,True
+PLD,UDR,0.673890,0.807601,Real Estate,Real Estate,Prologis,"UDR, Inc.",True
+GD,NOC,0.670118,0.812259,Industrials,Industrials,General Dynamics,Northrop Grumman,True
+PCG,XEL,0.668453,0.814306,Utilities,Utilities,PG&E Corporation,Xcel Energy,True
+AMT,SBAC,0.667863,0.815031,Real Estate,Real Estate,American Tower,SBA Communications,True
+CLX,KMB,0.666558,0.816629,Consumer Staples,Consumer Staples,Clorox,Kimberly-Clark,True
+CME,ICE,0.666107,0.817182,Financials,Financials,CME Group,Intercontinental Exchange,True
+CL,PG,0.665355,0.818102,Consumer Staples,Consumer Staples,Colgate-Palmolive,Procter & Gamble,True
+LIN,PPG,0.664733,0.818861,Materials,Materials,Linde plc,PPG Industries,True
+AME,PFG,0.663558,0.820294,Industrials,Financials,Ametek,Principal Financial Group,False
+JBHT,ODFL,0.659062,0.825758,Industrials,Industrials,J.B. Hunt,Old Dominion,True
+IEX,ROP,0.658657,0.826248,Industrials,Information Technology,IDEX Corporation,Roper Technologies,False
+AJG,BRO,0.656006,0.829450,Financials,Financials,Arthur J. Gallagher & Co.,Brown & Brown,True
+APD,LIN,0.654781,0.830926,Materials,Materials,Air Products,Linde plc,True
+ICE,NDAQ,0.654521,0.831239,Financials,Financials,Intercontinental Exchange,"Nasdaq, Inc.",True
+IBKR,SCHW,0.654492,0.831274,Financials,Financials,Interactive Brokers,Charles Schwab Corporation,True
+AMAT,TER,0.652954,0.833121,Information Technology,Information Technology,Applied Materials,Teradyne,True
+AVGO,TXN,0.651790,0.834517,Information Technology,Information Technology,Broadcom,Texas Instruments,True
+PGR,TRV,0.650500,0.836062,Financials,Financials,Progressive Corporation,Travelers Companies (The),True
+KDP,PEP,0.648810,0.838082,Consumer Staples,Consumer Staples,Keurig Dr Pepper,PepsiCo,True
+DG,DLTR,0.645303,0.842256,Consumer Staples,Consumer Staples,Dollar General,Dollar Tree,True
+MCHP,TER,0.644867,0.842773,Information Technology,Information Technology,Microchip Technology,Teradyne,True
+ITW,TEL,0.643248,0.844692,Industrials,Information Technology,Illinois Tool Works,TE Connectivity,False
+HON,PPG,0.642800,0.845222,Industrials,Materials,Honeywell Technologies,PPG Industries,False
+CBRE,IVZ,0.642525,0.845547,Real Estate,Financials,CBRE Group,Invesco,False
+ECL,LIN,0.641678,0.846549,Materials,Materials,Ecolab,Linde plc,True
+IEX,TDY,0.641574,0.846671,Industrials,Information Technology,IDEX Corporation,Teledyne Technologies,False
+ARE,WELL,0.640372,0.848090,Real Estate,Real Estate,Alexandria Real Estate Equities,Welltower,True
+HON,TXT,0.639399,0.849236,Industrials,Industrials,Honeywell Technologies,Textron,True
+STX,WDC,0.636914,0.852157,Information Technology,Information Technology,Seagate Technology,Western Digital,True
+GIS,MKC,0.635172,0.854199,Consumer Staples,Consumer Staples,General Mills,McCormick & Company,True
+HON,RTX,0.635077,0.854310,Industrials,Industrials,Honeywell Technologies,RTX Corporation,True
+ALL,CB,0.634941,0.854470,Financials,Financials,Allstate,Chubb Limited,True
+A,MTD,0.634932,0.854480,Health Care,Health Care,Agilent Technologies,Mettler Toledo,True
+MO,PM,0.634654,0.854805,Consumer Staples,Consumer Staples,Altria,Philip Morris International,True
+CL,PEP,0.634630,0.854833,Consumer Staples,Consumer Staples,Colgate-Palmolive,PepsiCo,True
+DVN,OKE,0.632260,0.857601,Energy,Energy,Devon Energy,Oneok,True
+CHD,CLX,0.631820,0.858114,Consumer Staples,Consumer Staples,Church & Dwight,Clorox,True
+RVTY,WAT,0.631624,0.858343,Health Care,Health Care,Revvity,Waters Corporation,True
+MAA,PSA,0.630600,0.859535,Real Estate,Real Estate,Mid-America Apartment Communities,Public Storage,True
+TEL,TXN,0.629696,0.860586,Information Technology,Information Technology,TE Connectivity,Texas Instruments,True
+GD,ITW,0.628993,0.861403,Industrials,Industrials,General Dynamics,Illinois Tool Works,True
+ACGL,EG,0.625397,0.865567,Financials,Financials,Arch Capital Group,Everest Group,True
+INTC,TXN,0.623098,0.868218,Information Technology,Information Technology,Intel,Texas Instruments,True
+PPG,SHW,0.622521,0.868884,Materials,Materials,PPG Industries,Sherwin-Williams,True
+HST,MAR,0.621007,0.870623,Real Estate,Consumer Discretionary,Host Hotels & Resorts,Marriott International,False
+ABT,TMO,0.620825,0.870833,Health Care,Health Care,Abbott Laboratories,Thermo Fisher Scientific,True
+SNA,SWK,0.620159,0.871597,Industrials,Industrials,Snap-on,Stanley Black & Decker,True
+AOS,ITW,0.618856,0.873091,Industrials,Industrials,A. O. Smith,Illinois Tool Works,True
+BDX,SYK,0.613147,0.879606,Health Care,Health Care,Becton Dickinson,Stryker Corporation,True
+BR,JKHY,0.612005,0.880903,Industrials,Financials,Broadridge Financial Solutions,Jack Henry & Associates,False
+ACGL,WRB,0.607311,0.886215,Financials,Financials,Arch Capital Group,W. R. Berkley Corporation,True
+GIS,MDLZ,0.607147,0.886401,Consumer Staples,Consumer Staples,General Mills,Mondelez International,True
+ETN,HUBB,0.602978,0.891092,Industrials,Industrials,Eaton Corporation,Hubbell Incorporated,True
+CF,MOS,0.601056,0.893246,Materials,Materials,CF Industries,Mosaic Company (The),True
+BLK,MA,0.601055,0.893247,Financials,Financials,BlackRock,Mastercard,True
+AMGN,REGN,0.598441,0.896169,Health Care,Health Care,Amgen,Regeneron Pharmaceuticals,True
+GPC,ITW,0.595592,0.899342,Consumer Discretionary,Industrials,Genuine Parts Company,Illinois Tool Works,False
+FDX,ITW,0.595387,0.899570,Industrials,Industrials,FedEx,Illinois Tool Works,True
+DHI,NVR,0.595296,0.899671,Consumer Discretionary,Consumer Discretionary,D. R. Horton,"NVR, Inc.",True
+BLK,BX,0.594366,0.900704,Financials,Financials,BlackRock,Blackstone Inc.,True
+A,BLK,0.593447,0.901723,Health Care,Financials,Agilent Technologies,BlackRock,False
+EMR,J,0.592443,0.902837,Industrials,Industrials,Emerson Electric,Jacobs Solutions,True
+GIS,PEP,0.592176,0.903132,Consumer Staples,Consumer Staples,General Mills,PepsiCo,True
+AIZ,GL,0.591853,0.903489,Financials,Financials,Assurant,Globe Life,True
+ACN,HON,0.590218,0.905298,Information Technology,Industrials,Accenture,Honeywell Technologies,False
+PEP,PM,0.589321,0.906288,Consumer Staples,Consumer Staples,PepsiCo,Philip Morris International,True
+ITW,UNP,0.588603,0.907080,Industrials,Industrials,Illinois Tool Works,Union Pacific Corporation,True
+BRK-B,CME,0.588198,0.907527,Financials,Financials,Berkshire Hathaway,CME Group,True
+CRH,IVZ,0.587334,0.908478,Materials,Financials,CRH plc,Invesco,False
+CMCSA,DIS,0.586609,0.909275,Communication Services,Communication Services,Comcast,Walt Disney Company (The),True
+ADSK,PTC,0.586011,0.909932,Information Technology,Information Technology,Autodesk,PTC Inc.,True
+MDT,SYK,0.584901,0.911152,Health Care,Health Care,Medtronic,Stryker Corporation,True
+F,PFG,0.584871,0.911185,Consumer Discretionary,Financials,Ford Motor Company,Principal Financial Group,False
+OKE,WMB,0.583566,0.912616,Energy,Energy,Oneok,Williams Companies,True
+FLEX,TEL,0.583366,0.912836,Information Technology,Information Technology,Flex Ltd.,TE Connectivity,True
+BRK-B,PAYX,0.583074,0.913155,Financials,Industrials,Berkshire Hathaway,Paychex,False
+GLW,ITW,0.582843,0.913408,Information Technology,Industrials,Corning Inc.,Illinois Tool Works,False
+DD,ECL,0.581401,0.914986,Industrials,Materials,DuPont,Ecolab,False
+BA,TXT,0.579968,0.916550,Industrials,Industrials,Boeing,Textron,True
+AMZN,GOOGL,0.578759,0.917868,Consumer Discretionary,Communication Services,Amazon,Alphabet Inc. (Class A),False
+CAT,URI,0.577948,0.918751,Industrials,Industrials,Caterpillar Inc.,United Rentals,True
+FDX,ODFL,0.576242,0.920606,Industrials,Industrials,FedEx,Old Dominion,True
+GIS,SJM,0.576038,0.920828,Consumer Staples,Consumer Staples,General Mills,J.M. Smucker Company (The),True
+ACN,CTSH,0.575558,0.921349,Information Technology,Information Technology,Accenture,Cognizant,True
+DOV,SLB,0.575199,0.921739,Industrials,Energy,Dover Corporation,Schlumberger,False
+JKHY,MA,0.574805,0.922166,Financials,Financials,Jack Henry & Associates,Mastercard,True
+AON,WTW,0.574332,0.922678,Financials,Financials,Aon plc,Willis Towers Watson,True
+HUM,UNH,0.573296,0.923801,Health Care,Health Care,Humana,UnitedHealth Group,True
+EME,J,0.572380,0.924792,Industrials,Industrials,Emcor,Jacobs Solutions,True
+AOS,MAS,0.571641,0.925591,Industrials,Industrials,A. O. Smith,Masco,True
+DIS,PSKY,0.571158,0.926112,Communication Services,Communication Services,Walt Disney Company (The),Paramount Skydance Corporation,True
+AXP,COF,0.571121,0.926152,Financials,Financials,American Express,Capital One,True
+GOOG,MSFT,0.569730,0.927653,Communication Services,Information Technology,Alphabet Inc. (Class C),Microsoft,False
+APH,SNPS,0.569029,0.928408,Information Technology,Information Technology,Amphenol,Synopsys,True
+LEN,MAS,0.567385,0.930178,Consumer Discretionary,Industrials,Lennar,Masco,False
+AMGN,PFE,0.566432,0.931201,Health Care,Health Care,Amgen,Pfizer,True
+AMT,PLD,0.566189,0.931462,Real Estate,Real Estate,American Tower,Prologis,True
+IEX,NDSN,0.564803,0.932950,Industrials,Industrials,IDEX Corporation,Nordson Corporation,True
+AMGN,TMO,0.564546,0.933224,Health Care,Health Care,Amgen,Thermo Fisher Scientific,True
+PSKY,WBD,0.564155,0.933643,Communication Services,Communication Services,Paramount Skydance Corporation,Warner Bros. Discovery,True
+ABT,MDT,0.563935,0.933879,Health Care,Health Care,Abbott Laboratories,Medtronic,True
+CAT,FCX,0.561770,0.936195,Industrials,Materials,Caterpillar Inc.,Freeport-McMoRan,False
+CMS,O,0.561687,0.936283,Utilities,Real Estate,CMS Energy,Realty Income,False
+BRK-B,JNJ,0.561242,0.936759,Financials,Health Care,Berkshire Hathaway,Johnson & Johnson,False
+FAST,ITW,0.560761,0.937271,Industrials,Industrials,Fastenal,Illinois Tool Works,True
+ADBE,CRM,0.559493,0.938624,Information Technology,Information Technology,Adobe Inc.,Salesforce,True
+FIS,JKHY,0.559218,0.938916,Financials,Financials,Fidelity National Information Services,Jack Henry & Associates,True
+AMGN,BIIB,0.558536,0.939642,Health Care,Health Care,Amgen,Biogen,True
+IFF,PPG,0.556584,0.941718,Materials,Materials,International Flavors & Fragrances,PPG Industries,True
+AES,CNP,0.555999,0.942339,Utilities,Utilities,AES Corporation,CenterPoint Energy,True
+BLK,LHX,0.555939,0.942402,Financials,Industrials,BlackRock,L3Harris,False
+INTC,MSFT,0.555230,0.943154,Information Technology,Information Technology,Intel,Microsoft,True
+GPN,MA,0.555136,0.943254,Financials,Financials,Global Payments,Mastercard,True
+IEX,WAB,0.554321,0.944118,Industrials,Industrials,IDEX Corporation,Wabtec,True
+AOS,LII,0.552708,0.945824,Industrials,Industrials,A. O. Smith,Lennox International,True
+GIS,HRL,0.552579,0.945961,Consumer Staples,Consumer Staples,General Mills,Hormel Foods,True
+MRK,PFE,0.552437,0.946111,Health Care,Health Care,Merck & Co.,Pfizer,True
+J,PWR,0.552318,0.946237,Industrials,Industrials,Jacobs Solutions,Quanta Services,True
+FLEX,JBL,0.552244,0.946315,Information Technology,Information Technology,Flex Ltd.,Jabil,True
+BKNG,EXPE,0.552099,0.946468,Consumer Discretionary,Consumer Discretionary,Booking Holdings,Expedia Group,True
+BLK,MAR,0.550547,0.948106,Financials,Consumer Discretionary,BlackRock,Marriott International,False
+AMGN,GILD,0.549744,0.948953,Health Care,Health Care,Amgen,Gilead Sciences,True
+INTU,PAYX,0.549684,0.949016,Information Technology,Industrials,Intuit,Paychex,False
+BAX,SYK,0.549327,0.949393,Health Care,Health Care,Baxter International,Stryker Corporation,True
+CTAS,ITW,0.549146,0.949583,Industrials,Industrials,Cintas,Illinois Tool Works,True
+EXPD,UPS,0.548092,0.950692,Industrials,Industrials,Expeditors International,United Parcel Service,True
+HD,MAS,0.547481,0.951334,Consumer Discretionary,Industrials,Home Depot (The),Masco,False
+HD,TJX,0.545953,0.952940,Consumer Discretionary,Consumer Discretionary,Home Depot (The),TJX Companies,True
+DLR,PLD,0.545549,0.953363,Real Estate,Real Estate,Digital Realty,Prologis,True
+BLK,MSCI,0.544151,0.954828,Financials,Financials,BlackRock,MSCI,True
+GE,ITW,0.542451,0.956608,Industrials,Industrials,GE Aerospace,Illinois Tool Works,True
+BLK,OMC,0.541823,0.957264,Financials,Communication Services,BlackRock,Omnicom Group,False
+CAT,DE,0.541525,0.957575,Industrials,Industrials,Caterpillar Inc.,Deere & Company,True
+MPWR,MU,0.539709,0.959470,Information Technology,Information Technology,Monolithic Power Systems,Micron Technology,True
+ITW,NUE,0.539427,0.959763,Industrials,Materials,Illinois Tool Works,Nucor,False
+CHRW,EXPD,0.538363,0.960872,Industrials,Industrials,C.H. Robinson,Expeditors International,True
+ADBE,MA,0.537875,0.961379,Information Technology,Financials,Adobe Inc.,Mastercard,False
+GPC,ORLY,0.537500,0.961769,Consumer Discretionary,Consumer Discretionary,Genuine Parts Company,O'Reilly Automotive,True
+EOG,EQT,0.536440,0.962870,Energy,Energy,EOG Resources,EQT Corporation,True
+PTC,SNPS,0.535951,0.963378,Information Technology,Information Technology,PTC Inc.,Synopsys,True
+CNC,UNH,0.535633,0.963708,Health Care,Health Care,Centene Corporation,UnitedHealth Group,True
+DLR,EQIX,0.533958,0.965445,Real Estate,Real Estate,Digital Realty,Equinix,True
+BLK,IP,0.533024,0.966412,Financials,Materials,BlackRock,International Paper,False
+CSCO,ITW,0.531929,0.967545,Information Technology,Industrials,Cisco,Illinois Tool Works,False
+AVY,PPG,0.531670,0.967812,Materials,Materials,Avery Dennison,PPG Industries,True
+MU,WDC,0.530463,0.969058,Information Technology,Information Technology,Micron Technology,Western Digital,True
+INCY,REGN,0.528738,0.970837,Health Care,Health Care,Incyte,Regeneron Pharmaceuticals,True
+BF-B,PEP,0.528393,0.971192,Consumer Staples,Consumer Staples,Brown–Forman,PepsiCo,True
+GIS,HSY,0.527143,0.972479,Consumer Staples,Consumer Staples,General Mills,Hershey Company (The),True
+CBRE,WY,0.526442,0.973199,Real Estate,Real Estate,CBRE Group,Weyerhaeuser,True
+BLK,ORCL,0.524160,0.975541,Financials,Information Technology,BlackRock,Oracle Corporation,False
+SYK,ZBH,0.522430,0.977313,Health Care,Health Care,Stryker Corporation,Zimmer Biomet,True
+FDS,MCO,0.522192,0.977556,Financials,Financials,FactSet,Moody's Corporation,True
+BRK-B,RSG,0.521830,0.977927,Financials,Industrials,Berkshire Hathaway,Republic Services,False
+BRK-B,IBM,0.521475,0.978289,Financials,Information Technology,Berkshire Hathaway,IBM,False
+CRL,TMO,0.518474,0.981352,Health Care,Health Care,Charles River Laboratories,Thermo Fisher Scientific,True
+ALB,LIN,0.518249,0.981581,Materials,Materials,Albemarle Corporation,Linde plc,True
+BRK-B,DIS,0.518080,0.981754,Financials,Communication Services,Berkshire Hathaway,Walt Disney Company (The),False
+PLD,WY,0.517481,0.982364,Real Estate,Real Estate,Prologis,Weyerhaeuser,True
+ERIE,WRB,0.516024,0.983846,Financials,Financials,Erie Indemnity,W. R. Berkley Corporation,True
+CCL,MAR,0.514587,0.985305,Consumer Discretionary,Consumer Discretionary,Carnival Corporation,Marriott International,True
+AMGN,CAH,0.511379,0.988556,Health Care,Health Care,Amgen,Cardinal Health,True
+NVDA,TXN,0.509923,0.990028,Information Technology,Information Technology,Nvidia,Texas Instruments,True
+ETN,JCI,0.508523,0.991441,Industrials,Industrials,Eaton Corporation,Johnson Controls,True
+CAH,HSIC,0.508521,0.991443,Health Care,Health Care,Cardinal Health,Henry Schein,True
+CRH,VMC,0.507882,0.992087,Materials,Materials,CRH plc,Vulcan Materials Company,True
+ADBE,TYL,0.506201,0.993779,Information Technology,Information Technology,Adobe Inc.,Tyler Technologies,True
+ADM,BG,0.505928,0.994055,Consumer Staples,Consumer Staples,Archer Daniels Midland,Bunge Global,True
+BRK-B,PEP,0.505837,0.994146,Financials,Consumer Staples,Berkshire Hathaway,PepsiCo,False
+CL,EL,0.503959,0.996033,Consumer Staples,Consumer Staples,Colgate-Palmolive,Estée Lauder Companies (The),True
+BSX,MDT,0.501387,0.998612,Health Care,Health Care,Boston Scientific,Medtronic,True
+ADP,VRSK,0.500972,0.999027,Industrials,Industrials,Automatic Data Processing,Verisk Analytics,True
+BALL,ITW,0.495629,1.004361,Materials,Industrials,Ball Corporation,Illinois Tool Works,False
+INCY,VRTX,0.494738,1.005248,Health Care,Health Care,Incyte,Vertex Pharmaceuticals,True
+FICO,TDY,0.494500,1.005485,Information Technology,Information Technology,Fair Isaac,Teledyne Technologies,True
+BLK,MGM,0.494137,1.005846,Financials,Consumer Discretionary,BlackRock,MGM Resorts,False
+BKNG,MA,0.493961,1.006021,Consumer Discretionary,Financials,Booking Holdings,Mastercard,False
+DGX,TMO,0.493695,1.006285,Health Care,Health Care,Quest Diagnostics,Thermo Fisher Scientific,True
+FCX,MOS,0.487649,1.012275,Materials,Materials,Freeport-McMoRan,Mosaic Company (The),True
+CSGP,MCO,0.487000,1.012917,Real Estate,Financials,CoStar Group,Moody's Corporation,False
+PAYX,SBUX,0.486875,1.013040,Industrials,Consumer Discretionary,Paychex,Starbucks,False
+ADM,PFG,0.486439,1.013470,Consumer Staples,Financials,Archer Daniels Midland,Principal Financial Group,False
+AMP,DAL,0.486113,1.013792,Financials,Industrials,Ameriprise Financial,Delta Air Lines,False
+STE,SYK,0.485382,1.014513,Health Care,Health Care,Steris,Stryker Corporation,True
+AAPL,SWKS,0.484674,1.015211,Information Technology,Information Technology,Apple Inc.,Skyworks Solutions,True
+LH,UNH,0.484502,1.015380,Health Care,Health Care,Labcorp,UnitedHealth Group,True
+EME,FIX,0.482823,1.017032,Industrials,Industrials,Emcor,Comfort Systems USA,True
+DGX,UHS,0.482233,1.017612,Health Care,Health Care,Quest Diagnostics,Universal Health Services,True
+AES,NRG,0.482181,1.017663,Utilities,Utilities,AES Corporation,NRG Energy,True
+HRL,TSN,0.480117,1.019689,Consumer Staples,Consumer Staples,Hormel Foods,Tyson Foods,True
+ECHO,IVZ,0.477939,1.021823,Communication Services,Financials,EchoStar,Invesco,False
+LLY,PFE,0.477175,1.022570,Health Care,Health Care,Lilly (Eli),Pfizer,True
+APH,VRSN,0.477078,1.022665,Information Technology,Information Technology,Amphenol,Verisign,True
+IEX,ROL,0.476628,1.023105,Industrials,Industrials,IDEX Corporation,"Rollins, Inc.",True
+CPRT,PFG,0.476544,1.023187,Industrials,Financials,Copart,Principal Financial Group,False
+HD,TSCO,0.475000,1.024695,Consumer Discretionary,Consumer Discretionary,Home Depot (The),Tractor Supply,True
+IT,PRU,0.474686,1.025002,Information Technology,Financials,Gartner,Prudential Financial,False
+DLTR,TGT,0.471009,1.028582,Consumer Staples,Consumer Staples,Dollar Tree,Target Corporation,True
+AMGN,BMY,0.469412,1.030134,Health Care,Health Care,Amgen,Bristol Myers Squibb,True
+TGT,TJX,0.469328,1.030216,Consumer Staples,Consumer Discretionary,Target Corporation,TJX Companies,False
+COST,WMT,0.467189,1.032290,Consumer Staples,Consumer Staples,Costco,Walmart,True
+IEX,LYV,0.466249,1.033200,Industrials,Communication Services,IDEX Corporation,Live Nation Entertainment,False
+ADP,EFX,0.466134,1.033311,Industrials,Industrials,Automatic Data Processing,Equifax,True
+ALGN,RVTY,0.462509,1.036814,Health Care,Health Care,Align Technology,Revvity,True
+HD,NKE,0.458614,1.040564,Consumer Discretionary,Consumer Discretionary,Home Depot (The),"Nike, Inc.",True
+COST,KR,0.457011,1.042103,Consumer Staples,Consumer Staples,Costco,Kroger,True
+HPQ,WDC,0.454755,1.044265,Information Technology,Information Technology,HP Inc.,Western Digital,True
+EME,WST,0.453933,1.045052,Industrials,Health Care,Emcor,West Pharmaceutical Services,False
+TECH,TMO,0.453372,1.045589,Health Care,Health Care,Bio-Techne,Thermo Fisher Scientific,True
+DXCM,PODD,0.451845,1.047048,Health Care,Health Care,Dexcom,Insulet Corporation,True
+BF-B,STZ,0.451343,1.047527,Consumer Staples,Consumer Staples,Brown–Forman,Constellation Brands,True
+ILMN,TMO,0.451222,1.047643,Health Care,Health Care,"Illumina, Inc.",Thermo Fisher Scientific,True
+ACN,LDOS,0.451011,1.047844,Information Technology,Industrials,Accenture,Leidos,False
+BLK,MSI,0.450442,1.048387,Financials,Information Technology,BlackRock,Motorola Solutions,False
+GIS,SYY,0.449707,1.049088,Consumer Staples,Consumer Staples,General Mills,Sysco,True
+MCHP,MRVL,0.449476,1.049309,Information Technology,Information Technology,Microchip Technology,Marvell Technology,True
+SBUX,YUM,0.449349,1.049430,Consumer Discretionary,Consumer Discretionary,Starbucks,Yum! Brands,True
+ADP,VZ,0.448916,1.049842,Industrials,Communication Services,Automatic Data Processing,Verizon,False
+FTNT,MA,0.444206,1.054319,Information Technology,Financials,Fortinet,Mastercard,False
+MCD,SBUX,0.444009,1.054505,Consumer Discretionary,Consumer Discretionary,McDonald's,Starbucks,True
+COST,TGT,0.442453,1.055980,Consumer Staples,Consumer Staples,Costco,Target Corporation,True
+IVZ,NTAP,0.441411,1.056966,Financials,Information Technology,Invesco,NetApp,False
+IVZ,TRMB,0.439839,1.058452,Financials,Information Technology,Invesco,Trimble Inc.,False
+CAH,CVS,0.439488,1.058784,Health Care,Health Care,Cardinal Health,CVS Health,True
+EW,MDT,0.437078,1.061058,Health Care,Health Care,Edwards Lifesciences,Medtronic,True
+TEL,ZBRA,0.436343,1.061750,Information Technology,Information Technology,TE Connectivity,Zebra Technologies,True
+TDG,TDY,0.433635,1.064298,Industrials,Information Technology,TransDigm Group,Teledyne Technologies,False
+FFIV,FTNT,0.432160,1.065683,Information Technology,Information Technology,"F5, Inc.",Fortinet,True
+BEN,GRMN,0.430596,1.067149,Financials,Consumer Discretionary,Franklin Resources,Garmin,False
+IRM,PLD,0.428209,1.069384,Real Estate,Real Estate,Iron Mountain,Prologis,True
+GEN,MA,0.425086,1.072300,Information Technology,Financials,Gen Digital,Mastercard,False
+ABT,EBAY,0.423309,1.073956,Health Care,Consumer Discretionary,Abbott Laboratories,eBay Inc.,False
+ALGN,COO,0.423285,1.073979,Health Care,Health Care,Align Technology,Cooper Companies (The),True
+CIEN,TEL,0.422202,1.074986,Information Technology,Information Technology,Ciena,TE Connectivity,True
+AKAM,TEL,0.421732,1.075423,Information Technology,Information Technology,Akamai Technologies,TE Connectivity,True
+QCOM,TER,0.416985,1.079829,Information Technology,Information Technology,Qualcomm,Teradyne,True
+ISRG,TMO,0.415916,1.080818,Health Care,Health Care,Intuitive Surgical,Thermo Fisher Scientific,True
+DGX,DVA,0.414607,1.082028,Health Care,Health Care,Quest Diagnostics,DaVita,True
+MA,TTWO,0.414506,1.082122,Financials,Communication Services,Mastercard,Take-Two Interactive,False
+AME,VLO,0.409562,1.086681,Industrials,Energy,Ametek,Valero Energy,False
+HD,TPR,0.405118,1.090763,Consumer Discretionary,Consumer Discretionary,Home Depot (The),"Tapestry, Inc.",True
+ROST,ULTA,0.405034,1.090840,Consumer Discretionary,Consumer Discretionary,Ross Stores,Ulta Beauty,True
+COHR,MPWR,0.402249,1.093391,Information Technology,Information Technology,Coherent Corp.,Monolithic Power Systems,True
+CAH,VTRS,0.401215,1.094335,Health Care,Health Care,Cardinal Health,Viatris,True
+GOOG,NFLX,0.401174,1.094373,Communication Services,Communication Services,Alphabet Inc. (Class C),Netflix,True
+DRI,SBUX,0.399138,1.096232,Consumer Discretionary,Consumer Discretionary,Darden Restaurants,Starbucks,True
+RL,SNA,0.397333,1.097877,Consumer Discretionary,Industrials,Ralph Lauren Corporation,Snap-on,False
+RMD,SYK,0.389034,1.105410,Health Care,Health Care,ResMed|,Stryker Corporation,True
+AMD,NVDA,0.379605,1.113907,Information Technology,Information Technology,Advanced Micro Devices,Nvidia,True
+LOW,WSM,0.376427,1.116757,Consumer Discretionary,Consumer Discretionary,Lowe's,"Williams-Sonoma, Inc.",True
+PODD,WST,0.376163,1.116994,Health Care,Health Care,Insulet Corporation,West Pharmaceutical Services,True
+BAX,IDXX,0.374678,1.118322,Health Care,Health Care,Baxter International,Idexx Laboratories,True
+KDP,MNST,0.372498,1.120270,Consumer Staples,Consumer Staples,Keurig Dr Pepper,Monster Beverage,True
+FCX,NEM,0.371253,1.121380,Materials,Materials,Freeport-McMoRan,Newmont,True
+AME,FSLR,0.371182,1.121444,Industrials,Information Technology,Ametek,First Solar,False
+DPZ,SBUX,0.370939,1.121660,Consumer Discretionary,Consumer Discretionary,Domino's,Starbucks,True
+DECK,RL,0.370263,1.122263,Consumer Discretionary,Consumer Discretionary,Deckers Brands,Ralph Lauren Corporation,True
+IVZ,TMUS,0.362897,1.128807,Financials,Communication Services,Invesco,T-Mobile US,False
+HAS,ITW,0.359276,1.132011,Consumer Discretionary,Industrials,Hasbro,Illinois Tool Works,False
+SMCI,TEL,0.353507,1.137096,Information Technology,Information Technology,Supermicro,TE Connectivity,True
+BBY,WSM,0.346550,1.143198,Consumer Discretionary,Consumer Discretionary,Best Buy,"Williams-Sonoma, Inc.",True
+CASY,KR,0.338686,1.150056,Consumer Staples,Consumer Staples,Casey's,Kroger,True
+AXON,TDY,0.331907,1.155935,Industrials,Information Technology,Axon Enterprise,Teledyne Technologies,False
+DHR,MMM,0.330763,1.156925,Health Care,Industrials,Danaher Corporation,3M,False
+LULU,NKE,0.304695,1.179241,Consumer Discretionary,Consumer Discretionary,Lululemon Athletica,"Nike, Inc.",True
+HAL,TPL,0.284025,1.196641,Energy,Energy,Halliburton,Texas Pacific Land Corporation,True
+CMG,SBUX,0.280120,1.199900,Consumer Discretionary,Consumer Discretionary,Chipotle Mexican Grill,Starbucks,True
+BRO,TKO,0.247475,1.226805,Financials,Communication Services,Brown & Brown,TKO Group Holdings,False
