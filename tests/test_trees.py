@@ -1,7 +1,7 @@
-"""Testing agent: sanity tests for the dynamic asset trees (Phase 2 output).
+"""Sanity tests for the dynamic asset trees (Phase 2 output).
 
-Run from ProjectRelated/tests/:   python -m pytest test_trees.py -q
-Reads the returns from ../data/final_2010_2025/ and the trees from ../analysis/phase2_trees/ (trees/tree_<end>.csv, windows.csv).
+Run from the repository root:   python -m pytest -q
+Reads the returns from outputs/data/final/ and the trees from outputs/trees/ (edge_lists/tree_<end>.csv, windows.csv).
 Every check recomputes from the returns, so it does not trust the tree script.
 """
 import glob
@@ -12,8 +12,8 @@ import pytest
 from scipy.sparse.csgraph import minimum_spanning_tree, connected_components
 
 HERE = os.path.dirname(__file__)
-DATA = os.environ.get("FINAL_DATA", os.path.join(HERE, "..", "data", "final_2010_2025"))
-TREES = os.environ.get("TREES_DIR", os.path.join(HERE, "..", "analysis", "phase2_trees"))
+DATA = os.environ.get("FINAL_DATA", os.path.join(HERE, "..", "outputs", "data", "final"))
+TREES = os.environ.get("TREES_DIR", os.path.join(HERE, "..", "outputs", "trees"))
 T, STEP = 1000, 21
 
 
@@ -31,7 +31,7 @@ def win():
 
 @pytest.fixture(scope="module")
 def trees():
-    files = sorted(glob.glob(os.path.join(TREES, "trees", "tree_*.csv")))
+    files = sorted(glob.glob(os.path.join(TREES, "edge_lists", "tree_*.csv")))
     return {os.path.basename(f)[5:-4]: pd.read_csv(f) for f in files}
 
 

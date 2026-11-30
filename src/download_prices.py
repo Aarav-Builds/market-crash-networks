@@ -1,10 +1,10 @@
-"""Option A data check: S&P 500 daily prices from Yahoo Finance.
-Run:  pip install yfinance pandas lxml requests
-      python check_option_a.py
-Writes into this folder: a_constituents.csv, a_prices.csv, a_summary.txt
+"""Step 1: download daily adjusted closes of today's S&P 500 companies from Yahoo Finance, 2010-2025.
+Run from the repository root:  python src/download_prices.py
+Writes to outputs/data/raw/: a_constituents.csv, a_prices.csv, a_summary.txt
 """
-import io, time
+import io, os, time
 import pandas as pd, requests, yfinance as yf
+from paths import RAW
 
 START, END = "2010-01-01", "2025-12-31"
 out = []
@@ -14,7 +14,7 @@ def log(*a):
 html = requests.get("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
                     headers={"User-Agent": "Mozilla/5.0 (course project data check)"}, timeout=60).text
 sp = pd.read_html(io.StringIO(html))[0]
-sp.to_csv("a_constituents.csv", index=False)
+sp.to_csv(os.path.join(RAW, "a_constituents.csv"), index=False)
 log("Constituent columns:", list(sp.columns))
 log("Constituents:", len(sp), "| sectors:", sp["GICS Sector"].nunique())
 log(sp["GICS Sector"].value_counts().to_string())
@@ -31,7 +31,7 @@ for i in range(0, len(tickers), 50):
     time.sleep(2)
 px = pd.concat(frames, axis=1)
 px = px.dropna(axis=1, how="all")
-px.to_csv("a_prices.csv")
+px.to_csv(os.path.join(RAW, "a_prices.csv"))
 
 log("\nyfinance version:", yf.__version__)
 log("Price table shape (days x tickers):", px.shape)
@@ -45,4 +45,4 @@ full = px.loc[:, first <= "2010-01-31"]
 log("Gaps inside full-history tickers (NaN cells):", int(full.isna().sum().sum()))
 log("Worst 10 tickers by missing days:\n" + px.isna().sum().sort_values(ascending=False).head(10).to_string())
 log("\nSample rows:\n" + px.iloc[:3, :5].to_string())
-open("a_summary.txt", "w", encoding="utf-8").write("\n".join(out))
+open(os.path.join(RAW, "a_summary.txt"), "w", encoding="utf-8").write("\n".join(out))

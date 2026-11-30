@@ -1,10 +1,10 @@
 """Export every tree as Cytoscape files.
 
-For each window (../analysis/phase2_trees/trees/tree_<end date>.csv) this writes, in all_windows/:
+For each window (outputs/trees/edge_lists/tree_<end date>.csv) this writes, in outputs/cytoscape/all_windows/:
   xgmml/tree_<end>.xgmml     ready to view: node positions, sector colours, sizes, ticker labels
                              and edge colours are stored in the file, so it opens styled and laid out
   graphml/tree_<end>.graphml plain data (attributes only); use with asset_tree_style.xml
-and once:
+and once, in outputs/cytoscape/:
   asset_tree_style.xml       Cytoscape style: fill by sector, size and label size by degree,
                              label = ticker, edge colour by distance (same colours as the Python figures)
   windows.csv                copy of the window table, to find a date
@@ -13,7 +13,7 @@ Node attributes: name (ticker), company, sector, sub_industry, degree, betweenne
 Edge attributes: rho, distance, same_sector
 Layout: Kamada-Kawai on the tree; each window starts from the previous window's positions,
 so consecutive windows look alike and a stock keeps roughly the same place.
-Run from this folder:  python export_cytoscape.py
+Run from the repository root:  python src/export_cytoscape.py
 """
 import os, shutil
 from xml.sax.saxutils import quoteattr
@@ -23,8 +23,9 @@ import networkx as nx
 import matplotlib
 from matplotlib import colors as mcolors
 
-TREES = os.environ.get("TREES_DIR", os.path.join("..", "analysis", "phase2_trees"))
-OUT = "all_windows"
+import paths
+TREES = os.environ.get("TREES_DIR", paths.TREES)
+OUT = os.path.join(paths.CYTOSCAPE, "all_windows")
 N_HUBS = 12
 SCALE = 2500                      # layout coordinates in pixels
 D_MIN, D_MAX = 0.2, 1.2           # fixed edge-colour scale for every window
@@ -56,7 +57,7 @@ for sub in ("xgmml", "graphml"):
 
 pos = None
 for _, w in windows.iterrows():
-    e = pd.read_csv(os.path.join(TREES, "trees", f"tree_{w.end_date}.csv"))
+    e = pd.read_csv(os.path.join(TREES, "edge_lists", f"tree_{w.end_date}.csv"))
     G = nx.from_pandas_edgelist(e, "source", "target", ["rho", "distance"])
     deg = dict(G.degree())
     btw = nx.betweenness_centrality(G)
@@ -171,6 +172,6 @@ S += ['        </continuousMapping>',
       '    </edge>',
       '  </visualStyle>',
       '</vizmap>']
-open("asset_tree_style.xml", "w", encoding="utf-8").write("\n".join(S) + "\n")
+open(os.path.join(paths.CYTOSCAPE, "asset_tree_style.xml"), "w", encoding="utf-8").write("\n".join(S) + "\n")
 shutil.copy(os.path.join(TREES, "windows.csv"), os.path.join(OUT, "windows.csv"))
 print("\ndone:", len(windows), "windows")

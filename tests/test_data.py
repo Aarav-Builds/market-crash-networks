@@ -1,7 +1,7 @@
-"""Testing agent: sanity tests for the final dataset (Phase 1 output).
+"""Sanity tests for the final dataset (Phase 1 output).
 
-Run from ProjectRelated/tests/:   python -m pytest test_data.py -q
-Reads ../data/final_2010_2025/: prices_final_*.csv, logreturns_final_*.csv, companies_final.csv.
+Run from the repository root:   python -m pytest -q
+Reads outputs/data/final/: prices_final_*.csv, logreturns_final_*.csv, companies_final.csv.
 Expected period and stock count come from environment variables, so the same tests serve
 1988-2011 (START=1988-01-04 END=2011-12-30 N_STOCKS=223) and 2010-2025 (the defaults below).
 """
@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-DATA = os.environ.get("FINAL_DATA", os.path.join(os.path.dirname(__file__), "..", "data", "final_2010_2025"))
+DATA = os.environ.get("FINAL_DATA", os.path.join(os.path.dirname(__file__), "..", "outputs", "data", "final"))
 START = pd.Timestamp(os.environ.get("START", "2010-01-04"))
 END = pd.Timestamp(os.environ.get("END", "2025-12-30"))
 N_STOCKS = int(os.environ["N_STOCKS"]) if "N_STOCKS" in os.environ else None   # None: take it from companies_final.csv

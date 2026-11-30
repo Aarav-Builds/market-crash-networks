@@ -1,14 +1,10 @@
-"""Download the S&P 500 index (^GSPC) for 2010-2025 and check it lines up with the dataset.
-
-Run from this folder (data/final_2010_2025):
-    pip install yfinance pandas
-    python get_sp500_index_2010_2025.py
-Writes: sp500_index_2010_2025.csv  (columns: Date, SP500)
+"""Step 3: download the S&P 500 index (^GSPC) for 2010-2025 and check it lines up with the dataset.
+Run from the repository root (after build_dataset.py):  python src/download_sp500_index.py
+Writes outputs/data/final/sp500_index_2010_2025.csv (columns: Date, SP500)
 """
 import os
 import pandas as pd, yfinance as yf
-
-os.chdir(os.path.dirname(os.path.abspath(__file__)))   # work in this script's folder, wherever it is run from
+from paths import FINAL
 
 d = yf.download("^GSPC", start="2010-01-01", end="2026-01-01", auto_adjust=True, progress=False)
 if d.empty:
@@ -19,9 +15,9 @@ if isinstance(close, pd.DataFrame):          # newer yfinance returns one column
 idx = close.rename("SP500").dropna()
 idx.index = pd.to_datetime(idx.index).tz_localize(None)
 idx.index.name = "Date"
-idx.to_csv("sp500_index_2010_2025.csv", date_format="%Y-%m-%d", float_format="%.4f")
+idx.to_csv(os.path.join(FINAL, "sp500_index_2010_2025.csv"), date_format="%Y-%m-%d", float_format="%.4f")
 
-prices = pd.read_csv("prices_final_2010_2025.csv", index_col=0, parse_dates=True)
+prices = pd.read_csv(os.path.join(FINAL, "prices_final_2010_2025.csv"), index_col=0, parse_dates=True)
 missing = prices.index.difference(idx.index)
 extra = idx.index.difference(prices.index)
 print(f"Saved sp500_index_2010_2025.csv: {len(idx)} days, {idx.index[0].date()} to {idx.index[-1].date()}")

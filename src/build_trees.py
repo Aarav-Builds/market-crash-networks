@@ -1,10 +1,10 @@
 """Phase 2: dynamic asset trees (Onnela et al. 2003), one minimum spanning tree per rolling window.
 
-Input  (from ../../data/final_2010_2025/, or the folder in env var FINAL_DATA):
-  logreturns_final_1988_2011.csv   daily log returns, one column per stock, no gaps
+Input  (from outputs/data/final/, or the folder in env var FINAL_DATA):
+  logreturns_final_2010_2025.csv   daily log returns, one column per stock, no gaps
   companies_final.csv              ticker, company name, GICS sector
-Output (in this folder):
-  trees/tree_<end date>.csv        edge list of each window's MST: source, target, rho, distance
+Output (in outputs/trees/, or the folder in env var TREES_DIR):
+  edge_lists/tree_<end date>.csv        edge list of each window's MST: source, target, rho, distance
   windows.csv                      one row per window: dates, N, edges, mean correlation, tree length
   nodes.csv                        node table (ticker, company, sector) for Cytoscape
   calm_tree_<end date>_cytoscape.csv   the calm sanity-check tree with sector columns, for Cytoscape
@@ -15,9 +15,9 @@ Method:
   rho = Pearson correlation of log returns inside the window
   d   = sqrt(2 (1 - rho))           (0 <= d <= 2)
   MST with Kruskal's algorithm on d (networkx)
-Run from the output folder:  python build_trees.py
-Other datasets: set FINAL_DATA (folder with logreturns_final_*.csv and companies_final.csv)
-and CALM_END (date of the calm sanity-check window), and run from a new output folder.
+Run from the repository root:  python src/build_trees.py
+Other datasets: set FINAL_DATA (folder with logreturns_final_*.csv and companies_final.csv),
+TREES_DIR (where to write) and CALM_END (date of the calm sanity-check window).
 """
 import os
 import numpy as np
@@ -26,7 +26,9 @@ import networkx as nx
 
 T, STEP = 1000, 21
 import glob
-DATA = os.environ.get("FINAL_DATA", os.path.join("..", "..", "data", "final_2010_2025"))
+import paths
+DATA = os.environ.get("FINAL_DATA", paths.FINAL)
+OUT = os.environ.get("TREES_DIR", paths.TREES)
 CALM_END = os.environ.get("CALM_END", "2017-12-29")   # sanity-check window: the window ending nearest this date
 RETURNS = glob.glob(os.path.join(DATA, "logreturns_final_*.csv"))
 assert len(RETURNS) == 1, f"expected one logreturns_final_*.csv in {DATA}, found {RETURNS}"
@@ -38,7 +40,7 @@ assert list(ret.columns) == sorted(comp.index), "returns and companies do not ma
 tickers = np.array(ret.columns)
 N = len(tickers)
 
-os.makedirs("trees", exist_ok=True)
+os.makedirs(os.path.join(OUT, "edge_lists"), exist_ok=True)
 rows, trees = [], {}
 starts = range(0, len(ret) - T + 1, STEP)
 for w, s in enumerate(starts):
@@ -55,7 +57,7 @@ for w, s in enumerate(starts):
         [(u, v, rho[idx[u], idx[v]], dd["weight"]) for u, v, dd in mst.edges(data=True)],
         columns=["source", "target", "rho", "distance"]).sort_values("distance")
     end = win.index[-1].date().isoformat()
-    edges.to_csv(os.path.join("trees", f"tree_{end}.csv"), index=False, float_format="%.6f")
+    edges.to_csv(os.path.join(OUT, "edge_lists", f"tree_{end}.csv"), index=False, float_format="%.6f")
     trees[end] = (mst, edges)
     rows.append({
         "window": w + 1,
@@ -70,11 +72,11 @@ for w, s in enumerate(starts):
     })
 
 windows = pd.DataFrame(rows)
-windows.to_csv("windows.csv", index=False, float_format="%.6f")
-comp.reset_index()[["Ticker", "Company", "GICS Sector", "GICS Sub-Industry"]].to_csv("nodes.csv", index=False)
+windows.to_csv(os.path.join(OUT, "windows.csv"), index=False, float_format="%.6f")
+comp.reset_index()[["Ticker", "Company", "GICS Sector", "GICS Sub-Industry"]].to_csv(os.path.join(OUT, "nodes.csv"), index=False)
 
 # ---- sanity checks -------------------------------------------------------------------
-lines = [f"Input: {RETURNS[0]}", f"Phase 2 sanity checks: {len(windows)} windows, T={T}, step={STEP}, N={N} stocks", ""]
+lines = [f"Input: {os.path.relpath(RETURNS[0], paths.ROOT)}", f"Phase 2 sanity checks: {len(windows)} windows, T={T}, step={STEP}, N={N} stocks", ""]
 ok_all = True
 for end, (mst, e) in trees.items():
     ok = (mst.number_of_nodes() == N and mst.number_of_edges() == N - 1 and nx.is_tree(mst)
@@ -118,7 +120,7 @@ for s in counts.index:
 cy = e.assign(source_sector=sector[e.source].values, target_sector=sector[e.target].values,
               source_company=comp.loc[e.source, "Company"].values, target_company=comp.loc[e.target, "Company"].values,
               same_sector=sector[e.source].values == sector[e.target].values)
-cy.to_csv(f"calm_tree_{calm.end_date}_cytoscape.csv", index=False, float_format="%.6f")
+cy.to_csv(os.path.join(OUT, f"calm_tree_{calm.end_date}_cytoscape.csv"), index=False, float_format="%.6f")
 
-open("sanity_check.txt", "w").write("\n".join(lines) + "\n")
+open(os.path.join(OUT, "sanity_check.txt"), "w").write("\n".join(lines) + "\n")
 print("\n".join(lines))

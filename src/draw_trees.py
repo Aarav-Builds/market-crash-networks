@@ -1,10 +1,10 @@
 """Step 2.4: draw asset trees for visual checking.
 
-Reads ../analysis/phase2_trees/ (trees/tree_<end date>.csv, windows.csv, nodes.csv) and writes tree_<end date>.png in this folder.
+Reads outputs/trees/ (edge_lists/tree_<end date>.csv, windows.csv, nodes.csv) and writes outputs/figures/tree_<end date>.png.
   nodes: coloured by GICS sector, sized by degree; the top hubs by degree are labelled
   links: coloured by distance d = sqrt(2(1 - rho)) (short = strongly correlated)
   layout: Kamada-Kawai on the tree (hop distances), seeded so the picture is reproducible
-Run from this folder:  python draw_trees.py 2017-12-22 2020-04-28
+Run from the repository root:  python src/draw_trees.py 2017-12-22 2020-04-28
 (each argument picks the window whose end date is nearest to it; trees drawn together share one colour scale)
 """
 import os, sys
@@ -25,14 +25,15 @@ SECTOR_COLOURS = {
     "Communication Services": "#000000",
 }
 
-TREES = os.environ.get("TREES_DIR", os.path.join("..", "analysis", "phase2_trees"))
+import paths
+TREES = os.environ.get("TREES_DIR", paths.TREES)
 windows = pd.read_csv(os.path.join(TREES, "windows.csv"))
 nodes = pd.read_csv(os.path.join(TREES, "nodes.csv")).set_index("Ticker")
 
 
 def pick(target):
     w = windows.iloc[(pd.to_datetime(windows.end_date) - pd.Timestamp(target)).abs().argmin()]
-    return w, pd.read_csv(os.path.join(TREES, "trees", f"tree_{w.end_date}.csv"))
+    return w, pd.read_csv(os.path.join(TREES, "edge_lists", f"tree_{w.end_date}.csv"))
 
 
 def draw(w, e, norm):
@@ -70,10 +71,10 @@ def draw(w, e, norm):
                  f"Node size = degree; labels = top {N_LABELS} hubs (degree in brackets)", fontsize=11)
     ax.set_axis_off()
     ax.autoscale()
-    out = f"tree_{w.end_date}.png"
+    out = os.path.join(paths.FIGURES, f"tree_{w.end_date}.png")
     fig.savefig(out, dpi=150, bbox_inches="tight")
     plt.close(fig)
-    print(out, "| hubs:", ", ".join(f"{n} {sector[n]} {deg[n]}" for n in hubs[:6]))
+    print(os.path.relpath(out, paths.ROOT), "| hubs:", ", ".join(f"{n} {sector[n]} {deg[n]}" for n in hubs[:6]))
 
 
 picked = [pick(t) for t in sys.argv[1:] or ["2017-12-22", "2020-04-28"]]
