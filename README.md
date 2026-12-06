@@ -11,7 +11,6 @@ outputs/   everything the code generates
   data/raw/      Yahoo Finance download
   data/final/    the 416-stock dataset and the S&P 500 index
   trees/         edge_lists/ (one tree per window), windows.csv, nodes.csv
-  figures/       tree pictures
   cytoscape/     Cytoscape style (all_windows/ is generated, not committed)
 ```
 
@@ -24,10 +23,11 @@ python src/download_prices.py
 python src/build_dataset.py
 python src/download_sp500_index.py
 python src/build_trees.py
-python src/draw_trees.py 2017-12-22 2020-04-28
 python src/export_cytoscape.py
 python -m pytest -q
 ```
+
+Tree diagrams are drawn in Cytoscape, not by code: open a file from `outputs/cytoscape/all_windows/xgmml/` and apply `asset_tree_style.xml`.
 
 The large price and return CSVs are not committed; the first two steps recreate them.
 

@@ -6,7 +6,7 @@ For each window (outputs/trees/edge_lists/tree_<end date>.csv) this writes, in o
   graphml/tree_<end>.graphml plain data (attributes only); use with asset_tree_style.xml
 and once, in outputs/cytoscape/:
   asset_tree_style.xml       Cytoscape style: fill by sector, size and label size by degree,
-                             label = ticker, edge colour by distance (same colours as the Python figures)
+                             label = ticker, edge colour by distance
   windows.csv                copy of the window table, to find a date
 
 Node attributes: name (ticker), company, sector, sub_industry, degree, betweenness, is_hub (top 12 by degree), x, y
