@@ -1,7 +1,7 @@
 """Sanity tests for the dynamic asset trees (Phase 2 output).
 
 Run from the repository root:   python -m pytest -q
-Reads the returns from outputs/data/final/ and the trees from outputs/trees/ (edge_lists/tree_<end>.csv, windows.csv).
+Reads the returns from 02_build_dataset/output/ and the trees from 04_build_trees/output/ (edge_lists/tree_<end>.csv, windows.csv).
 Every check recomputes from the returns, so it does not trust the tree script.
 """
 import glob
@@ -12,8 +12,8 @@ import pytest
 from scipy.sparse.csgraph import minimum_spanning_tree, connected_components
 
 HERE = os.path.dirname(__file__)
-DATA = os.environ.get("FINAL_DATA", os.path.join(HERE, "..", "outputs", "data", "final"))
-TREES = os.environ.get("TREES_DIR", os.path.join(HERE, "..", "outputs", "trees"))
+DATA = os.environ.get("FINAL_DATA", os.path.join(HERE, "..", "02_build_dataset", "output"))
+TREES = os.environ.get("TREES_DIR", os.path.join(HERE, "..", "04_build_trees", "output"))
 T, STEP = 1000, 21
 
 

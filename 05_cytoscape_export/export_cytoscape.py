@@ -1,10 +1,10 @@
 """Export every tree as Cytoscape files.
 
-For each window (outputs/trees/edge_lists/tree_<end date>.csv) this writes, in outputs/cytoscape/all_windows/:
+For each window (04_build_trees/output/edge_lists/tree_<end date>.csv) this writes, in 05_cytoscape_export/output/all_windows/:
   xgmml/tree_<end>.xgmml     ready to view: node positions, sector colours, sizes, ticker labels
                              and edge colours are stored in the file, so it opens styled and laid out
   graphml/tree_<end>.graphml plain data (attributes only); use with asset_tree_style.xml
-and once, in outputs/cytoscape/:
+and once, in 05_cytoscape_export/output/:
   asset_tree_style.xml       Cytoscape style: fill by sector, size and label size by degree,
                              label = ticker, edge colour by distance
   windows.csv                copy of the window table, to find a date
@@ -13,7 +13,7 @@ Node attributes: name (ticker), company, sector, sub_industry, degree, betweenne
 Edge attributes: rho, distance, same_sector
 Layout: Kamada-Kawai on the tree; each window starts from the previous window's positions,
 so consecutive windows look alike and a stock keeps roughly the same place.
-Run from the repository root:  python src/export_cytoscape.py
+Run from the repository root:  python 05_cytoscape_export/export_cytoscape.py
 """
 import os, shutil
 from xml.sax.saxutils import quoteattr
@@ -23,9 +23,11 @@ import networkx as nx
 import matplotlib
 from matplotlib import colors as mcolors
 
-import paths
-TREES = os.environ.get("TREES_DIR", paths.TREES)
-OUT = os.path.join(paths.CYTOSCAPE, "all_windows")
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+TREES = os.environ.get("TREES_DIR", os.path.join(ROOT, "04_build_trees", "output"))
+STYLE_DIR = os.path.join(HERE, "output")
+OUT = os.path.join(STYLE_DIR, "all_windows")
 N_HUBS = 12
 SCALE = 2500                      # layout coordinates in pixels
 D_MIN, D_MAX = 0.2, 1.2           # fixed edge-colour scale for every window
@@ -172,6 +174,6 @@ S += ['        </continuousMapping>',
       '    </edge>',
       '  </visualStyle>',
       '</vizmap>']
-open(os.path.join(paths.CYTOSCAPE, "asset_tree_style.xml"), "w", encoding="utf-8").write("\n".join(S) + "\n")
+open(os.path.join(STYLE_DIR, "asset_tree_style.xml"), "w", encoding="utf-8").write("\n".join(S) + "\n")
 shutil.copy(os.path.join(TREES, "windows.csv"), os.path.join(OUT, "windows.csv"))
 print("\ndone:", len(windows), "windows")

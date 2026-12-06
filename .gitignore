@@ -1,11 +1,11 @@
-# Large generated data: recreated by src/download_prices.py and src/build_dataset.py
-outputs/data/raw/a_prices.csv
-outputs/data/final/prices_final_2010_2025.csv
-outputs/data/final/logreturns_final_2010_2025.csv
+# Large generated data: recreated by steps 01 and 02
+01_download_prices/output/a_prices.csv
+02_build_dataset/output/prices_final_2010_2025.csv
+02_build_dataset/output/logreturns_final_2010_2025.csv
 *.xlsx
 
-# Generated Cytoscape files for all 144 windows (~100 MB): src/export_cytoscape.py
-outputs/cytoscape/all_windows/
+# Generated Cytoscape files for all 144 windows (~100 MB): step 05
+05_cytoscape_export/output/all_windows/
 
 # Not part of the code repository
 archive/

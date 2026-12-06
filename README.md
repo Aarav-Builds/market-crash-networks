@@ -2,34 +2,23 @@
 
 Dynamic asset trees (Onnela et al., 2003) for 416 S&P 500 stocks, 2010–2025: one minimum spanning tree of the correlation network per 1,000-day window, step 21 days (144 windows).
 
-## Folders
+## Steps
 
-```
-src/       code
-tests/     checks on the dataset and the trees
-outputs/   everything the code generates
-  data/raw/      Yahoo Finance download
-  data/final/    the 416-stock dataset and the S&P 500 index
-  trees/         edge_lists/ (one tree per window), windows.csv, nodes.csv
-  cytoscape/     Cytoscape style (all_windows/ is generated, not committed)
-```
+Each folder is one step: its script, and an `output/` folder with what the script writes. Run them in order from the repository root, after `pip install -r requirements.txt`.
 
-## Run
+| Step | Run | Output |
+|---|---|---|
+| 01 Download prices | `python 01_download_prices/download_prices.py` | Daily adjusted closes of today's S&P 500 companies from Yahoo Finance |
+| 02 Build dataset | `python 02_build_dataset/build_dataset.py` | 416 stocks with a price on every day: prices, log returns, sectors, excluded stocks |
+| 03 S&P 500 index | `python 03_sp500_index/download_sp500_index.py` | Index level for marking the crash periods |
+| 04 Build trees | `python 04_build_trees/build_trees.py` | One tree per window (`edge_lists/`), `windows.csv`, `nodes.csv`, sanity checks |
+| 05 Cytoscape export | `python 05_cytoscape_export/export_cytoscape.py` | Cytoscape files for every window and the style file |
 
-From the repository root, after `pip install -r requirements.txt`:
+Tests: `python -m pytest -q`
 
-```
-python src/download_prices.py
-python src/build_dataset.py
-python src/download_sp500_index.py
-python src/build_trees.py
-python src/export_cytoscape.py
-python -m pytest -q
-```
+Tree diagrams are drawn in Cytoscape: open a file from `05_cytoscape_export/output/all_windows/xgmml/` and apply `asset_tree_style.xml`.
 
-Tree diagrams are drawn in Cytoscape, not by code: open a file from `outputs/cytoscape/all_windows/xgmml/` and apply `asset_tree_style.xml`.
-
-The large price and return CSVs are not committed; the first two steps recreate them.
+The large price and return CSVs and `all_windows/` are not committed; steps 01, 02 and 05 recreate them.
 
 ## License
 

@@ -1,9 +1,9 @@
 """Phase 2: dynamic asset trees (Onnela et al. 2003), one minimum spanning tree per rolling window.
 
-Input  (from outputs/data/final/, or the folder in env var FINAL_DATA):
+Input  (from 02_build_dataset/output/, or the folder in env var FINAL_DATA):
   logreturns_final_2010_2025.csv   daily log returns, one column per stock, no gaps
   companies_final.csv              ticker, company name, GICS sector
-Output (in outputs/trees/, or the folder in env var TREES_DIR):
+Output (in 04_build_trees/output/, or the folder in env var TREES_DIR):
   edge_lists/tree_<end date>.csv        edge list of each window's MST: source, target, rho, distance
   windows.csv                      one row per window: dates, N, edges, mean correlation, tree length
   nodes.csv                        node table (ticker, company, sector) for Cytoscape
@@ -15,7 +15,7 @@ Method:
   rho = Pearson correlation of log returns inside the window
   d   = sqrt(2 (1 - rho))           (0 <= d <= 2)
   MST with Kruskal's algorithm on d (networkx)
-Run from the repository root:  python src/build_trees.py
+Run from the repository root:  python 04_build_trees/build_trees.py
 Other datasets: set FINAL_DATA (folder with logreturns_final_*.csv and companies_final.csv),
 TREES_DIR (where to write) and CALM_END (date of the calm sanity-check window).
 """
@@ -26,9 +26,10 @@ import networkx as nx
 
 T, STEP = 1000, 21
 import glob
-import paths
-DATA = os.environ.get("FINAL_DATA", paths.FINAL)
-OUT = os.environ.get("TREES_DIR", paths.TREES)
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+DATA = os.environ.get("FINAL_DATA", os.path.join(ROOT, "02_build_dataset", "output"))
+OUT = os.environ.get("TREES_DIR", os.path.join(HERE, "output"))
 CALM_END = os.environ.get("CALM_END", "2017-12-29")   # sanity-check window: the window ending nearest this date
 RETURNS = glob.glob(os.path.join(DATA, "logreturns_final_*.csv"))
 assert len(RETURNS) == 1, f"expected one logreturns_final_*.csv in {DATA}, found {RETURNS}"
@@ -76,7 +77,7 @@ windows.to_csv(os.path.join(OUT, "windows.csv"), index=False, float_format="%.6f
 comp.reset_index()[["Ticker", "Company", "GICS Sector", "GICS Sub-Industry"]].to_csv(os.path.join(OUT, "nodes.csv"), index=False)
 
 # ---- sanity checks -------------------------------------------------------------------
-lines = [f"Input: {os.path.relpath(RETURNS[0], paths.ROOT)}", f"Phase 2 sanity checks: {len(windows)} windows, T={T}, step={STEP}, N={N} stocks", ""]
+lines = [f"Input: {os.path.relpath(RETURNS[0], ROOT)}", f"Phase 2 sanity checks: {len(windows)} windows, T={T}, step={STEP}, N={N} stocks", ""]
 ok_all = True
 for end, (mst, e) in trees.items():
     ok = (mst.number_of_nodes() == N and mst.number_of_edges() == N - 1 and nx.is_tree(mst)

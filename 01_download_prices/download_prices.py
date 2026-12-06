@@ -1,10 +1,13 @@
 """Step 1: download daily adjusted closes of today's S&P 500 companies from Yahoo Finance, 2010-2025.
-Run from the repository root:  python src/download_prices.py
-Writes to outputs/data/raw/: a_constituents.csv, a_prices.csv, a_summary.txt
+Run from the repository root:  python 01_download_prices/download_prices.py
+Writes to 01_download_prices/output/: a_constituents.csv, a_prices.csv, a_summary.txt
 """
 import io, os, time
 import pandas as pd, requests, yfinance as yf
-from paths import RAW
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+RAW = os.path.join(HERE, "output")
+os.makedirs(RAW, exist_ok=True)
 
 START, END = "2010-01-01", "2025-12-31"
 out = []

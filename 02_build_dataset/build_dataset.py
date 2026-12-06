@@ -1,4 +1,4 @@
-"""Step 2: build the final 2010-2025 dataset from outputs/data/raw/a_prices.csv.
+"""Step 2: build the final 2010-2025 dataset from 01_download_prices/output/a_prices.csv.
 
 Rules (decided 13 Nov 2026, matching the proposal):
   * Prices: Yahoo Finance adjusted close (splits and dividends), from download_prices.py.
@@ -8,13 +8,18 @@ Rules (decided 13 Nov 2026, matching the proposal):
 Reads a_prices.csv either as download_prices.py writes it (dates as rows) or in the layout of the
 project's original copy, which was re-saved in Excel (tickers as rows, DD-MM-YYYY dates as columns,
 blank cells turned into 0). In both cases 0 is treated as missing.
-Run from the repository root:  python src/build_dataset.py
-Writes to outputs/data/final/: prices_final_2010_2025.csv, logreturns_final_2010_2025.csv,
+Run from the repository root:  python 02_build_dataset/build_dataset.py
+Writes to 02_build_dataset/output/: prices_final_2010_2025.csv, logreturns_final_2010_2025.csv,
 companies_final.csv, excluded_2010_2025.csv, dataset_final_2010_2025.xlsx
 """
 import os
 import numpy as np, pandas as pd
-from paths import RAW, FINAL
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+RAW = os.path.join(ROOT, "01_download_prices", "output")
+FINAL = os.path.join(HERE, "output")
+os.makedirs(FINAL, exist_ok=True)
 
 SRC = os.path.join(RAW, "a_prices.csv")
 EXCLUDE = {
@@ -64,7 +69,7 @@ sectors = companies["GICS Sector"].value_counts()
 readme = [
     ["Final dataset: S&P 500 stocks, daily, 2010-2025"],
     [""],
-    ["Source", "Yahoo Finance via yfinance (src/download_prices.py), adjusted close (splits and dividends)"],
+    ["Source", "Yahoo Finance via yfinance (01_download_prices/download_prices.py), adjusted close (splits and dividends)"],
     ["Period", f"{prices.index[0].date()} to {prices.index[-1].date()}, {len(prices)} trading days"],
     ["Companies", f"{len(complete)}: every company in today's S&P 500 with a price on all {len(prices)} days minus SW (see Excluded)"],
     ["Log returns", f"ln(P_t / P_t-1), {len(returns)} days (starts {returns.index[0].date()})"],
@@ -73,7 +78,7 @@ readme = [
     ["Ticker history", "Some tickers carry a predecessor's prices before a merger or rename (e.g. TMUS = MetroPCS before 2013, TKO = WWE before 2023, WBD = Discovery before 2022); kept, since the price series are continuous"],
     ["Survivorship bias", "Only companies in today's index that traded for all 16 years; firms that left the index are absent"],
     ["Code reads", "the CSV files in this folder. This .xlsx is for viewing; do not re-save the CSVs in Excel."],
-    ["Built by", "src/build_dataset.py"],
+    ["Built by", "02_build_dataset/build_dataset.py"],
 ]
 with pd.ExcelWriter(os.path.join(FINAL, "dataset_final_2010_2025.xlsx"), engine="openpyxl") as xw:
     pd.DataFrame(readme).to_excel(xw, sheet_name="README", index=False, header=False)

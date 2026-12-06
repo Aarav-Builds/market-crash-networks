@@ -1,4 +1,4 @@
-Input: outputs/data/final/logreturns_final_2010_2025.csv
+Input: 02_build_dataset/output/logreturns_final_2010_2025.csv
 Phase 2 sanity checks: 144 windows, T=1000, step=21, N=416 stocks
 
 Every tree has 416 nodes, 415 edges, is connected and acyclic, distances in [0, 2]: True
