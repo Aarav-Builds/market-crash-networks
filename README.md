@@ -22,6 +22,24 @@ Tree diagrams are drawn in Cytoscape: open a file from `05_cytoscape_export/outp
 
 The large price and return CSVs are not committed; steps 01 and 02 recreate them.
 
+## Formulas
+
+Daily log return of stock $i$ (P = adjusted closing price), step 02:
+
+$$r_i(t) = \ln P_i(t) - \ln P_i(t-1)$$
+
+Correlation of stocks $i$ and $j$ over one 1,000-day window ($\langle\cdot\rangle$ = average over the window, $\sigma$ = standard deviation), step 04:
+
+$$\rho_{ij} = \frac{\langle r_i r_j \rangle - \langle r_i \rangle \langle r_j \rangle}{\sigma_i \sigma_j}$$
+
+Distance between the two stocks (0 when $\rho = 1$, 2 when $\rho = -1$), step 04:
+
+$$d_{ij} = \sqrt{2\,(1 - \rho_{ij})}$$
+
+Normalized tree length, the average distance over the tree's $N - 1 = 415$ links, step 04:
+
+$$L(t) = \frac{1}{N-1} \sum_{(i,j) \in \text{tree}} d_{ij}$$
+
 ## License
 
 Code: MIT (see `LICENSE`). Market data: Yahoo Finance, under its own terms.
