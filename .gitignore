@@ -4,9 +4,6 @@
 02_build_dataset/output/logreturns_final_2010_2025.csv
 *.xlsx
 
-# Generated Cytoscape files for all 144 windows (~100 MB): step 05
-05_cytoscape_export/output/all_windows/
-
 # Not part of the code repository
 archive/
 writing/
