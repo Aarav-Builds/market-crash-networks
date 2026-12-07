@@ -14,6 +14,7 @@ Each folder is one step: its script, and an `output/` folder with what the scrip
 | 04 Build trees | `python 04_build_trees/build_trees.py` | One tree per window (`edge_lists/`), `windows.csv`, `nodes.csv`, sanity checks |
 | 05 Cytoscape export | `python 05_cytoscape_export/export_cytoscape.py` | Cytoscape files for every window (`all_windows/`) and the style file |
 | 06 Timeline figure | `python 06_timeline_figure/plot_timeline.py` | S&P 500, mean correlation and tree length L over the 144 windows |
+| 07 Hub distance | `python 07_hub_distance/hub_distance.py` | Average number of steps from each stock to the tree's hub, per window |
 
 Tests: `python -m pytest -q`
 
