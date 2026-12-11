@@ -2,7 +2,7 @@
 
 Dynamic asset trees (Onnela et al., 2003) for 416 S&P 500 stocks, 2010–2025: one minimum spanning tree of the correlation network per 1,000-day window, step 21 days (144 windows).
 
-**Final report:** [CSCI4430_Final_Report_Aarav.pdf](report/CSCI4430_Final_Report_Aarav.pdf)
+**Final report:** [view on GitHub](report/CSCI4430_Final_Report_Aarav.pdf) · [download the PDF](https://github.com/Aarav-Builds/market-crash-networks/raw/main/report/CSCI4430_Final_Report_Aarav.pdf)
 
 ## Steps
 
