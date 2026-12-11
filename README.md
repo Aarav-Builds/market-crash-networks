@@ -2,6 +2,8 @@
 
 Dynamic asset trees (Onnela et al., 2003) for 416 S&P 500 stocks, 2010–2025: one minimum spanning tree of the correlation network per 1,000-day window, step 21 days (144 windows).
 
+**Final report:** [CSCI4430_Final_Report_Aarav.pdf](report/CSCI4430_Final_Report_Aarav.pdf)
+
 ## Steps
 
 Each folder is one step: its script, and an `output/` folder with what the script writes. Run them in order from the repository root, after `pip install -r requirements.txt`.
